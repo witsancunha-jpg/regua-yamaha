@@ -1,0 +1,13 @@
+{
+  "pesos": {
+    "participacao": 25,
+    "perguntas": 20,
+    "dor": 20,
+    "fechamento": 20,
+    "equilibrio": 15
+  },
+  "meta_participacao_min": 60,
+  "meta_participacao_max": 80,
+  "palavras_dor": ["problema", "gasto", "manutenção", "caro", "dificuldade", "dor"],
+  "palavras_fechamento": ["fechar", "vamos fechar", "avançar", "hoje", "vamos fazer"]
+}
